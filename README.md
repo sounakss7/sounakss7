@@ -1,21 +1,27 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0f766e&height=220&section=header&text=Sounak%20Sarkar&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%2FML%20Engineer%20%E2%80%A2%20Agentic%20AI%20Systems%20Architect&descAlignY=62&descColor=94a3b8"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1e293b,100:0f766e&height=230&section=header&text=Sounak%20Sarkar&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=AI%2FML%20Engineer%20%E2%80%A2%20Agentic%20AI%20Systems%20Architect&descAlignY=62&descColor=94a3b8" alt="Sounak Sarkar Header"/>
 </p>
 
 <p align="center">
-  <a href="https://sounakss7.github.io/AI_PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-Neural%20Cartographer-00A389?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/sounak-sarkar-aa230a248/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/sounakss7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://leetcode.com/sounakss7"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="https://kaggle.com/sounakss7"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-  <a href="mailto:hrick3130@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=780&height=34&lines=Patented+Agentic+AI+Architect+(Indian+Patent+%23202631059925);Multi-Tenant+GraphRAG%2C+Hybrid+Retrieval+%26+AST+Code+Sandboxes;Deterministic+OR+Solvers+%2B+LangGraph+HITL+Control+Towers;Best+Paper+Award+%E2%80%A2+ET+GenAI+Hackathon+2026+Semi-Finalist" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://sounakss7.github.io/AI_PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-Neural%20Cartographer-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sounak-sarkar-aa230a248/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/sounakss7"><img src="https://img.shields.io/badge/GitHub-sounakss7-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://leetcode.com/sounakss7"><img src="https://img.shields.io/badge/LeetCode-Algorithms-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="https://kaggle.com/sounakss7"><img src="https://img.shields.io/badge/Kaggle-ML%20Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="mailto:hrick3130@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20%2F%20Collab-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Kolkata%2C%20India-00A389?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/Education-B.Tech%20CSE%20(AI%20%26%20ML)%20%2726-6366F1?style=flat-square&logo=academia&logoColor=white" alt="Education"/>
   <img src="https://img.shields.io/badge/Patent-Filed%20%23202631059925-F59E0B?style=flat-square&logo=buffer&logoColor=white" alt="Patent"/>
-  <img src="https://img.shields.io/badge/Status-Open%20for%20Opportunities-10B981?style=flat-square&logo=target&logoColor=white" alt="Status"/>
+  <img src="https://img.shields.io/badge/Status-Open%20for%20AI%2FML%20Roles-10B981?style=flat-square&logo=target&logoColor=white" alt="Status"/>
 </p>
 
 <p align="center">
@@ -26,123 +32,218 @@
   <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/sounakss7/sounakss7/main/cloners.json&style=flat-square" alt="Unique Cloners"/>
 </p>
 
----
-
-### 👨‍💻 Executive Profile
-
-I am an **AI/ML Engineer** pursuing a B.Tech in Computer Science & Engineering (Artificial Intelligence & Machine Learning) at **Dr. Sudhir Chandra Sur Institute of Technology (MAKAUT)**, graduating in **2026**.
-
-My core focus lies in architecting **production-grade Autonomous Agentic AI Systems**, **Multi-Tenant Graph-RAG & Hybrid Retrieval engines**, and **Decoupled FastAPI Multi-Agent Backends** with reproducible quality benchmarks and zero-trust security guardrails.
-
-- 🧠 **Multi-Agent Orchestration & HITL**: Designing cyclic **LangGraph** state machines with `interrupt` + `MemorySaver` Human-in-the-Loop (HITL) checkpointing, **Mixture of Agents (MoA)** blind LLM-as-a-judge arenas, and Planner-Researcher-Critic workflows backed by stateless **FastAPI** SSE services, **PostgreSQL (RLS)**, and **Redis** rate limiting.
-- ⚡ **Multi-Tenant Graph-RAG & Isolated Sandboxes**: Building `X-Tenant-ID` isolated retrieval engines fusing **Qdrant** dense vectors, Lucene-smoothed **BM25**, and **2-hop NetworkX GraphRAG** via 3-Way RRF & FlashRank reranking, paired with async background ingestion queues and **AST-validated isolated `python -I` sandboxes**.
-- 🛡️ **Zero-Trust AI Guardrails & Auth**: Engineering end-to-end defense pipelines (`InputGuard`, `OutputGuard`, `MemoryGuard`, `AuditLogger`), numeric faithfulness guards, **Dual JWT / Supabase Auth (`ES256`/`HS256`) + Google SMTP 6-digit Email OTP**, and `HMAC-SHA256` tenant-scoped vector memory.
-- 🔬 **Published Research & Intellectual Property**: Co-authored award-winning research (*Best Paper Award*, indexed on Google Scholar), filed an Indian Patent (**Application No. 202631059925**, InPASS verified), and ranked **Semi-Finalist @ ET Gen AI Hackathon 2026**.
+<p align="center">
+  <a href="#-flagship-engineering-systems"><b>Flagship Systems</b></a> •
+  <a href="#-patents-publications--honors"><b>Patents &amp; Honors</b></a> •
+  <a href="#-technical-arsenal"><b>Tech Stack</b></a> •
+  <a href="#-github--problem-solving-analytics"><b>Analytics</b></a> •
+  <a href="#-lets-build-together"><b>Contact</b></a>
+</p>
 
 ---
 
-### 🌟 Flagship Engineering Projects
+### ⚡ Impact & Recognition at a Glance
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 Neuroplexa AI (AGENT_MIND)</h3>
-      <p><b>Patented Decoupled FastAPI + Streamlit Multi-Modal Agentic Workspace</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/Patent-Filed_%23202631059925-orange?style=flat-square" />
-        <img src="https://img.shields.io/badge/FastAPI-Docker_%2B_Render-009688?style=flat-square" />
-        <img src="https://img.shields.io/badge/Auth-JWT_%2F_Supabase_%2F_OTP-6366F1?style=flat-square" />
-        <img src="https://img.shields.io/badge/Tests-115_Passing-brightgreen?style=flat-square" />
-      </p>
-      <ul>
-        <li><b>Decoupled Production Stack</b>: Modular <code>ui/</code> client talking via HTTP/ASGI to a stateless FastAPI SSE backend, backed by <b>PostgreSQL (RLS) / SQLite</b>, <b>Redis</b> sliding-window rate limiting, Docker Compose, and Render deployment.</li>
-        <li><b>Dual Auth &amp; 6-Digit Email OTP</b>: PBKDF2-SHA256 + HS256 JWT, Supabase Auth (<code>ES256</code>/<code>HS256</code>), Google/Custom SMTP 6-digit OTP verification (465 SSL / 587 STARTTLS), and 1-Click Demo Guest mode.</li>
-        <li><b>Evaluated Routing &amp; MoA Arena</b>: <code>SelfRouter</code> achieves <b>92.22% accuracy / 0.9222 Macro-F1</b> (0.018ms median, 0/12 neg-trap errors) with Groq <code>gpt-oss-120b</code> fallback (100% on edge cases); blind judge achieves <b>100% A/B position consistency</b> with HITL winner override.</li>
-        <li><b>Zero-Trust Guardrails &amp; Dense Memory</b>: 4-layer security (<code>InputGuard</code> 90.48% acc, <code>OutputGuard</code> 91.67% acc with Luhn redaction) + <code>HMAC-SHA256</code> Qdrant isolation scoring <b>100% Hit@1 / 1.0000 MRR@5</b> with <b>0/15 cross-tenant leaks</b>.</li>
-        <li><b>Intellectual Property</b>: Indian Patent Application <b>#202631059925</b> (IPO Kolkata Branch 31, InPASS verified).</li>
-      </ul>
-      <p>
-        🔗 <a href="https://mutimodal.streamlit.app"><b>Live Application</b></a> &nbsp;|&nbsp;
-        📂 <a href="https://github.com/sounakss7/AGENT_MIND"><b>Source Code</b></a>
-      </p>
+    <td width="25%" align="center" valign="top">
+      <h3>🏛️ Patent Filed</h3>
+      <p><b><code>#202631059925</code></b></p>
+      <sub>Multi-Model Agentic AI &amp; Vector Security (<code>AGENT_MIND</code>) • IPO Kolkata • InPASS Verified</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>⚡ NexusRAG (agentic-rag-engine)</h3>
-      <p><b>Multi-Tenant GraphRAG, Hybrid Retrieval &amp; Isolated Sandbox Engine</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-Async_Jobs_%26_SSE-009688?style=flat-square" />
-        <img src="https://img.shields.io/badge/Multi--Tenant-X--Tenant--ID-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/GraphRAG-2--Hop_NetworkX-purple?style=flat-square" />
-        <img src="https://img.shields.io/badge/CI-Ruff_%2B_Pytest-brightgreen?style=flat-square" />
-      </p>
-      <ul>
-        <li><b>Multi-Tenant Isolation &amp; API Security</b>: Strict <code>X-Tenant-ID</code> isolation across Qdrant payload filters, per-tenant BM25 &amp; NetworkX graphs, Bearer/<code>X-API-Key</code> auth, sliding-window rate limits (<code>429</code>), and <code>202 Accepted</code> async ingestion jobs.</li>
-        <li><b>3-Way Hybrid + 2-Hop GraphRAG</b>: Fuses Qdrant dense vectors (<code>gemini-embedding-001</code>), Lucene-smoothed BM25, and 1-hop/2-hop <code>NetworkX MultiDiGraph</code> traversal via RRF (<i>k</i>=60) &amp; FlashRank reranking over Parent-Child chunks.</li>
-        <li><b>AST-Validated Isolated Python Sandbox</b>: Static AST allowlist + isolated <code>python -I</code> subprocess (stripped env, 5s timeout) paired with a programmatic citation index &amp; LLM grounding critic.</li>
-        <li><b>Reproducible 30-Question PDF+MD Benchmark</b>: Live mode scores <b>0.963 Context Recall@4</b>, <b>0.781 MRR</b>, <b>1.000 Multi-Hop Recall</b>, <b>1.000 Quant Sandbox Accuracy (7/7)</b>, and <b>1.000 Negative Abstention (3/3)</b>.</li>
-        <li><b>Cloud Ready</b>: Docker Compose, 1-click Render Blueprint (<code>render.yaml</code>), Streamlit Control Center, and GitHub Actions CI.</li>
-      </ul>
-      <p>
-        🔗 <a href="https://agentic-rag-engine.streamlit.app"><b>Live Application</b></a> &nbsp;|&nbsp;
-        📂 <a href="https://github.com/sounakss7/agentic-rag-engine"><b>Source Code</b></a>
-      </p>
+    <td width="25%" align="center" valign="top">
+      <h3>🏆 Best Paper Award</h3>
+      <p><b>Google Scholar + DOI</b></p>
+      <sub>Peer-reviewed Multi-Agentic C Autograder using AST + Self-Oracle verification</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Indian Supply Chain Resilience Control Tower</h3>
-      <p><b>5-Agent LangGraph System with Dijkstra/Batch OR Solver &amp; HITL</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/LangGraph-5--Agent_%2B_HITL-orange?style=flat-square" />
-        <img src="https://img.shields.io/badge/Core-Dijkstra_%2B_Batch_OR-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Models-Gemini_2.5_%2B_Groq-purple?style=flat-square" />
-        <img src="https://img.shields.io/badge/CI-Ruff_%2B_Pytest-brightgreen?style=flat-square" />
-      </p>
-      <ul>
-        <li><b>"The LLM Must NOT Do the Math"</b>: Deterministic Operations Research core (<code>resilience_solver.py</code>) computes graph Dijkstra routing, multi-order shared-quota batch allocation, and Total Landed Cost (₹) minimization with zero LLM arithmetic.</li>
-        <li><b>Structured Intake, HITL &amp; Faithfulness Guard</b>: Gemini <code>2.5-flash</code> parses raw alerts into schema-validated <code>DisruptionEvent</code> objects and writes CSCO briefings checked by <code>verify_numeric_faithfulness</code>; Groq verifies carrier constraints; LangGraph <code>interrupt</code> + <code>MemorySaver</code> gates high-cost reroutes for human approval.</li>
-        <li><b>Indian Freight Topology &amp; SQL Audit</b>: Models 25 FMCG SKUs across manufacturing, port, and hub corridors with 4 national carriers, persisting all plans, retries, HITL approvals, and quarantined payloads to SQLite / MySQL.</li>
-        <li><b>Reproducible N=100 Benchmark (<code>seed=42</code>)</b>: Across 33 impacted orders (separating 67 unaffected), achieved <b>93.9% resolution rate (31/33)</b>, saving <b>₹12,35,531</b> (~₹12.36L) and avoiding <b>194.5 delay days</b> (avg 5.89 days/order) in <b>6.29s</b>.</li>
-        <li><b>Accolade</b>: <b>Semi-Finalist at ET Gen AI Hackathon 2026</b> (Top ~6,000 of 55,000+ teams nationwide).</li>
-      </ul>
-      <p>
-        🔗 <a href="https://scmworkflow.streamlit.app"><b>Live Application</b></a> &nbsp;|&nbsp;
-        📂 <a href="https://github.com/sounakss7/SCM_AGENTIC_WORKFLOW"><b>Source Code</b></a>
-      </p>
+    <td width="25%" align="center" valign="top">
+      <h3>🌟 Top ~11% Nationwide</h3>
+      <p><b>ET GenAI 2026</b></p>
+      <sub>Semi-Finalist among <b>55,000+ teams</b> (5-Agent LangGraph + Deterministic OR)</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎓 Multi-Agentic C Autograder &amp; Research</h3>
-      <p><b>Deterministic Academic Assessment via Agentic AI</b></p>
-      <p>
-        <img src="https://img.shields.io/badge/Award-Best_Paper_Winner-gold?style=flat-square" />
-        <img src="https://img.shields.io/badge/Indexed-Google_Scholar-4285F4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Domain-AST_%2B_Self--Oracle-darkgreen?style=flat-square" />
-      </p>
-      <ul>
-        <li><b>Peer-Reviewed Publication</b>: <i>"Agentic AI in Academic Assessment: A Multi-Agentic Autograder for Robust and Deterministic C Programming Submissions."</i></li>
-        <li><b>AST &amp; Self-Oracle Verification</b>: Combines Abstract Syntax Tree structural validation, dynamic self-oracle test generation, and OCR for handwritten code evaluation.</li>
-        <li><b>Recognition</b>: Awarded <b>Best Paper Award</b>; indexed on <b>Google Scholar with assigned DOI</b>.</li>
-      </ul>
-      <hr style="margin: 8px 0; border: none; border-top: 1px solid #334155;"/>
-      <h3>🎨 Neural Cartographer &amp; Applied Builds</h3>
-      <ul>
-        <li><b><a href="https://github.com/sounakss7/AI_PORTFOLIO">AI Portfolio (Neural Cartographer)</a></b>: Interactive React 19 + Vite 8 + Tailwind v4 control dashboard with custom HTML5 Canvas neural simulation &amp; GA4 telemetry (<a href="https://sounakss7.github.io/AI_PORTFOLIO/">Live</a>).</li>
-        <li><b><a href="https://github.com/sounakss7/smart-expense-tracker-api">Smart Expense Tracker API</a></b>: FastAPI + Pydantic + hybrid Gemini Flash / offline NLP personal finance assistant with Chart.js visualizations.</li>
-        <li><b>🩺 Breast Cancer Detection System</b>: XGBoost clinical classification pipeline (<b>98% accuracy</b>) served as a containerized FastAPI microservice.</li>
-      </ul>
+    <td width="25%" align="center" valign="top">
+      <h3>📊 Verified Engineering</h3>
+      <p><b><code>115+</code> CI Tests</b></p>
+      <sub><code>0.963</code> Context Recall@4 • <code>₹12.36L</code> OR Savings • <code>100%</code> Hit@1 Memory</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🛠️ Technical Arsenal & Competencies
+### 👨‍💻 Engineering Philosophy
+
+I am a final-year B.Tech CSE (AI &amp; ML) engineer at **Dr. Sudhir Chandra Sur Institute of Technology (MAKAUT, '26)** building **production-grade Agentic AI systems** that prioritize deterministic guarantees, multi-tenant isolation, and empirical evaluation over fragile prompt wrappers:
+
+- **⚙️ Deterministic Cores Over LLM Guesswork**: Offloading math, routing, and constraint satisfaction to **Operations Research solvers**, **AST-validated isolated `python -I` sandboxes**, and **<0.1ms regex/negative-guard automata**, reserving LLMs for structured extraction, synthesis, and blind judging.
+- **🔒 Zero-Trust Security & Multi-Tenancy**: Enforcing `X-Tenant-ID` isolation across **Qdrant**, **BM25**, and **NetworkX GraphRAG**, paired with `HMAC-SHA256` memory scoping, **Luhn-validated PII redaction**, **PostgreSQL RLS**, **Redis** sliding-window rate limits, and **Dual JWT / Supabase + SMTP 6-digit Email OTP**.
+- **📏 Reproducible Benchmarks & CI**: Every flagship repository ships with automated `pytest` + `ruff` GitHub Actions pipelines and reproducible `evals/` suites measuring F1, Recall@K, MRR, A/B judge consistency, and guardrail false-positive rates.
+
+---
+
+### 🚀 Flagship Engineering Systems
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Neuroplexa AI (<code>AGENT_MIND</code>)</h3>
+      <p><i>Patented Decoupled FastAPI + Streamlit Multi-Modal Agentic Workspace &amp; MoA Arena</i></p>
+      <p>
+        <img src="https://img.shields.io/badge/Patent-Filed_%23202631059925-F59E0B?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-Docker_%2B_Render-009688?style=flat-square" />
+        <img src="https://img.shields.io/badge/Auth-JWT_%2F_Supabase_%2F_OTP-6366F1?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tests-115_Passing-10B981?style=flat-square" />
+      </p>
+      <p align="center">
+        <a href="https://mutimodal.streamlit.app">
+          <img src="https://raw.githubusercontent.com/sounakss7/AGENT_MIND/main/assets/demo_walkthrough.gif" alt="Neuroplexa AI Live Demo" width="100%"/>
+        </a>
+      </p>
+      <ul>
+        <li><b>Decoupled Microservice Stack</b>: Modular <code>ui/</code> client talking via HTTP/ASGI to a stateless FastAPI SSE backend, with <b>PostgreSQL (RLS) / SQLite</b> persistence, <b>Redis</b> rate limiting, Docker Compose, and Render deployment.</li>
+        <li><b>Dual Auth &amp; 6-Digit Email OTP</b>: PBKDF2-SHA256 + HS256 JWT, Supabase Auth (<code>ES256</code>/<code>HS256</code>), Google/Custom SMTP 6-digit OTP verification (465/587), and 1-Click Demo Guest mode.</li>
+        <li><b>Hybrid Routing &amp; Blind MoA Arena</b>: Sub-millisecond <code>SelfRouter</code> + Groq <code>gpt-oss-120b</code> fallback; concurrent contender arena scored by a blind LLM judge with HITL winner override.</li>
+        <li><b>4-Layer Zero-Trust Vector Security</b>: <code>InputGuard</code>, <code>OutputGuard</code> (Luhn card &amp; Aadhaar/PAN redaction), <code>MemoryGuard</code>, and Qdrant <code>AuditLogger</code> with <code>HMAC-SHA256</code> identity scoping.</li>
+      </ul>
+      <details>
+        <summary><b>📊 View Verified AI/ML Eval Benchmarks (<code>evals/run_evals.py</code>)</b></summary>
+        <br/>
+        <table>
+          <tr><th>Subsystem</th><th>Measured Result</th></tr>
+          <tr><td><b>SelfRouter (90Q)</b></td><td><b>92.22% Acc / 0.9222 Macro-F1</b> (0/12 neg-trap errors, 0.018ms p50)</td></tr>
+          <tr><td><b>Groq Edge Fallback</b></td><td><b>100.00% Acc</b> on 15 hard metaphorical queries</td></tr>
+          <tr><td><b>Blind LLM Judge</b></td><td><b>100.00% Pairwise Acc</b> &amp; <b>100% A/B Swap Consistency</b> (24 calls)</td></tr>
+          <tr><td><b>Dense Vector Memory</b></td><td><b>100% Hit@1 • 1.0000 MRR@5 • 0/15 Cross-Tenant Leaks</b></td></tr>
+          <tr><td><b>Security Guardrails</b></td><td><code>InputGuard</code> <b>90.48% Acc</b> (0.909 F1) • <code>OutputGuard</code> <b>91.67% Acc</b></td></tr>
+        </table>
+      </details>
+      <p>
+        <a href="https://mutimodal.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
+        <a href="https://github.com/sounakss7/AGENT_MIND"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ NexusRAG (<code>agentic-rag-engine</code>)</h3>
+      <p><i>Multi-Tenant GraphRAG, 3-Way Hybrid Retrieval &amp; Isolated Python Sandbox Engine</i></p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-Async_Jobs_%26_SSE-009688?style=flat-square" />
+        <img src="https://img.shields.io/badge/Multi--Tenant-X--Tenant--ID-2563EB?style=flat-square" />
+        <img src="https://img.shields.io/badge/GraphRAG-2--Hop_NetworkX-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/CI-Ruff_%2B_Pytest-10B981?style=flat-square" />
+      </p>
+      <p align="center">
+        <a href="https://agentic-rag-engine.streamlit.app">
+          <img src="https://raw.githubusercontent.com/sounakss7/agentic-rag-engine/main/docs/demo_preview.gif" alt="NexusRAG Live Demo" width="100%"/>
+        </a>
+      </p>
+      <ul>
+        <li><b>Multi-Tenant Isolation &amp; API Controls</b>: Strict <code>X-Tenant-ID</code> partitioning across Qdrant payload filters, per-tenant BM25 &amp; NetworkX graphs, Bearer/<code>X-API-Key</code> auth, rate limiting (<code>429</code>), and <code>202 Accepted</code> async ingestion jobs.</li>
+        <li><b>3-Way Hybrid + 2-Hop GraphRAG</b>: Fuses Qdrant (<code>gemini-embedding-001</code>), Lucene-smoothed BM25, and 1-hop/2-hop <code>NetworkX MultiDiGraph</code> traversal via RRF (<i>k</i>=60) &amp; FlashRank reranking over Parent-Child chunks.</li>
+        <li><b>AST-Validated Isolated Sandbox</b>: Static AST allowlist + isolated <code>python -I</code> subprocess (stripped env, 5s timeout) + programmatic citation index &amp; LLM grounding critic.</li>
+        <li><b>Cloud Ready</b>: Asynchronous FastAPI SSE streaming, Docker Compose, 1-click Render Blueprint (<code>render.yaml</code>), and Streamlit Control Center.</li>
+      </ul>
+      <details>
+        <summary><b>📊 View 30-Question Live PDF+MD Ablation Benchmarks</b></summary>
+        <br/>
+        <table>
+          <tr><th>Configuration</th><th>Recall@4</th><th>MRR</th><th>Multi-Hop</th><th>Quant Acc</th></tr>
+          <tr><td><code>naive_bm25_flat</code></td><td>0.926</td><td>0.701</td><td>1.000</td><td>0.000</td></tr>
+          <tr><td><code>hybrid_parent_rerank</code></td><td><b>0.963</b></td><td><b>0.781</b></td><td>1.000</td><td>0.000</td></tr>
+          <tr><td><code>nexusrag_full_graph</code></td><td><b>0.963</b></td><td><b>0.781</b></td><td><b>1.000</b></td><td><b>1.000 (7/7)</b></td></tr>
+        </table>
+        <sub>Negative-control abstention rate: <b>1.000 (3/3)</b> • Sandbox P50: <b>1,321.93 ms</b></sub>
+      </details>
+      <p>
+        <a href="https://agentic-rag-engine.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
+        <a href="https://github.com/sounakss7/agentic-rag-engine"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Indian Supply Chain Resilience Control Tower</h3>
+      <p><i>5-Agent LangGraph System with Dijkstra/Batch OR Solver &amp; HITL Checkpointing</i></p>
+      <p>
+        <img src="https://img.shields.io/badge/LangGraph-5--Agent_%2B_HITL-F97316?style=flat-square" />
+        <img src="https://img.shields.io/badge/Core-Dijkstra_%2B_Batch_OR-0284C7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Models-Gemini_2.5_%2B_Groq-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/CI-Ruff_%2B_Pytest-10B981?style=flat-square" />
+      </p>
+      <p align="center">
+        <a href="https://scmworkflow.streamlit.app">
+          <img src="https://raw.githubusercontent.com/sounakss7/SCM_AGENTIC_WORKFLOW/main/docs/dashboard_control_tower.png" alt="SCM Control Tower Dashboard" width="100%"/>
+        </a>
+      </p>
+      <ul>
+        <li><b>"The LLM Must NOT Do the Math"</b>: Deterministic OR solver (<code>resilience_solver.py</code>) computes Dijkstra routing, multi-order shared-quota batch allocation, and Total Landed Cost (₹) minimization with zero LLM arithmetic.</li>
+        <li><b>Structured Intake, HITL &amp; Faithfulness Guard</b>: Gemini <code>2.5-flash</code> parses raw alerts into schema-validated <code>DisruptionEvent</code> objects and writes CSCO briefings verified by <code>verify_numeric_faithfulness</code>; Groq checks carrier rules; LangGraph <code>interrupt</code> + <code>MemorySaver</code> gates high-cost reroutes for human approval.</li>
+        <li><b>Indian Freight Topology &amp; SQL Audit</b>: Models 25 FMCG SKUs across manufacturing, port, and hub corridors with 4 national carriers, persisting plans, retries, HITL approvals, and quarantined inputs to SQLite / MySQL.</li>
+      </ul>
+      <details>
+        <summary><b>📊 View N=100 Benchmark (<code>seed=42</code>) &amp; Route Map Preview</b></summary>
+        <br/>
+        <p align="center">
+          <img src="https://raw.githubusercontent.com/sounakss7/SCM_AGENTIC_WORKFLOW/main/docs/route_map_batch.png" alt="SCM Route Map and Batch Allocator" width="100%"/>
+        </p>
+        <table>
+          <tr><th>Metric (Impacted vs. Unaffected Split)</th><th>Verified Value</th></tr>
+          <tr><td><b>Impacted / Unaffected Scenarios</b></td><td>33 impacted / 67 unaffected (100 total)</td></tr>
+          <tr><td><b>Resolution Success Rate</b></td><td><b>93.9%</b> (31 / 33 impacted orders)</td></tr>
+          <tr><td><b>Total Cost Saved</b></td><td><b>₹12,35,531.00</b> (~₹12.36 Lakhs)</td></tr>
+          <tr><td><b>Delay Avoided &amp; Runtime</b></td><td><b>194.5 days</b> (5.89d avg) in <b>6.29s</b></td></tr>
+        </table>
+      </details>
+      <p>
+        <a href="https://scmworkflow.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
+        <a href="https://github.com/sounakss7/SCM_AGENTIC_WORKFLOW"><img src="https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 Multi-Agentic C Autograder &amp; Applied AI Builds</h3>
+      <p><i>Peer-Reviewed Academic AI Research, Full-Stack Systems &amp; Clinical ML</i></p>
+      <p>
+        <img src="https://img.shields.io/badge/Award-Best_Paper_Winner-EAB308?style=flat-square" />
+        <img src="https://img.shields.io/badge/Indexed-Google_Scholar-4285F4?style=flat-square" />
+        <img src="https://img.shields.io/badge/React_19-Vite_8_%2B_Tailwind_v4-06B6D4?style=flat-square" />
+        <img src="https://img.shields.io/badge/ML-XGBoost_98%25-10B981?style=flat-square" />
+      </p>
+      <ul>
+        <li><b>🏆 Multi-Agentic C Autograder (Best Paper Award)</b>: <i>"Agentic AI in Academic Assessment: A Multi-Agentic Autograder for Robust and Deterministic C Programming Submissions."</i> Combines AST structural validation, self-oracle test synthesis, and OCR for handwritten code — indexed on <b>Google Scholar with assigned DOI</b>.</li>
+        <li><b>🎨 <a href="https://github.com/sounakss7/AI_PORTFOLIO">Neural Cartographer (AI Portfolio)</a></b>: Interactive <b>React 19 + Vite 8 + Tailwind v4</b> obsidian control dashboard featuring a custom HTML5 2D neural network simulation (<code>NeuralCanvas.jsx</code>), interactive agent drawer, and GA4 custom telemetry.</li>
+        <li><b>💳 <a href="https://github.com/sounakss7/smart-expense-tracker-api">Smart Expense Tracker &amp; AI Financial Assistant</a></b>: <b>FastAPI + Pydantic</b> personal finance API with Magic AI natural-language expense parsing (dual-engine Google Gemini Flash + offline NLP fallback), budget health scoring, and Chart.js visuals.</li>
+        <li><b>🩺 Breast Cancer Detection Microservice</b>: High-precision clinical diagnostic classification pipeline powered by <b>XGBoost (98% accuracy)</b> served via containerized FastAPI + Docker.</li>
+      </ul>
+      <p>
+        <a href="https://sounakss7.github.io/AI_PORTFOLIO/"><img src="https://img.shields.io/badge/Live_Portfolio-Neural_Cartographer-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio"/></a>
+        <a href="https://github.com/sounakss7?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repos"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📜 Patents, Publications & Honors
+
+| Type | Title &amp; Details | Verification / Impact |
+| :--- | :--- | :--- |
+| 🏛️ **Indian Patent Filed** | **Multi-Model Agentic AI System with Mixture of Agents &amp; Vector Security Pipeline (<code>AGENT_MIND</code>)** — IPO Kolkata Branch `31` (CGPDTM) | Application No. **`202631059925`** • [InPASS Public Search](https://ipindiaservices.gov.in/publicsearch) |
+| 🏆 **Best Paper Award** | *Agentic AI in Academic Assessment: A Multi-Agentic Autograder for Robust and Deterministic C Programming Submissions* | International Conference • **Google Scholar** indexed with DOI |
+| 🌟 **National Hackathon** | **ET Gen AI Hackathon 2026** — *Indian Supply Chain Resilience Control Tower* (5-Agent LangGraph + Deterministic OR Solver) | **Semi-Finalist** • Top ~6,000 of **55,000+ teams** nationwide |
+
+---
+
+### 🔧 Technical Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,postgres,redis,react,tailwind,vite,mysql,sqlite,linux,git,githubactions&perline=13" alt="Core Tech Stack Icons" />
+</p>
 
 <table>
   <thead>
     <tr>
-      <th width="28%" align="left">Domain</th>
-      <th width="72%" align="left">Technologies &amp; Frameworks</th>
+      <th width="26%" align="left">Domain</th>
+      <th width="74%" align="left">Technologies, Frameworks &amp; Patterns</th>
     </tr>
   </thead>
   <tbody>
@@ -226,15 +327,15 @@ My core focus lies in architecting **production-grade Autonomous Agentic AI Syst
 
 ---
 
-### 📜 Patents & Honors
-
-- 🏛️ **Indian Patent Filed**: *Application No. 202631059925* — **Multi-Model Agentic AI System with Mixture of Agents & Vector Security Pipeline (AGENT_MIND)** | Indian Patent Office (IPO), Kolkata Branch `31` • Controller General of Patents, Designs & Trade Marks (CGPDTM) • Verified on [InPASS](https://ipindiaservices.gov.in/publicsearch).
-- 🏆 **Best Paper Award**: International Academic Research Conference — *Co-authored research on Multi-Agentic Autograder systems for robust C program assessment* (Indexed on Google Scholar with assigned DOI).
-- 🌟 **Semi-Finalist @ ET Gen AI Hackathon 2026**: Ranked among the **top ~6,000 of 55,000+ teams** nationwide for the Indian Supply Chain Resilience Control Tower (5-Agent LangGraph + Deterministic Dijkstra/Batch OR Solver + HITL Checkpointing).
-
----
-
 ### 📊 GitHub & Problem Solving Analytics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sounakss7/sounakss7/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sounakss7/sounakss7/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/sounakss7/sounakss7/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=sounakss7&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
@@ -257,32 +358,26 @@ My core focus lies in architecting **production-grade Autonomous Agentic AI Syst
 
 ---
 
-### 🤝 Let's Collaborate & Connect
+### 🤝 Let's Build Together
 
-I am actively open to discussions on **Agentic AI Systems**, **Enterprise Multi-Tenant Graph-RAG Engineering**, **Applied Machine Learning**, and **Full-time / High-Impact Roles**.
+Open to high-impact roles and collaborations in **Agentic AI Systems**, **Enterprise Multi-Tenant Graph-RAG**, **FastAPI Microservices**, and **Applied Machine Learning**.
 
 <p align="center">
-  <a href="https://sounakss7.github.io/AI_PORTFOLIO/">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-00A389?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+  <a href="https://sounakss7.github.io/AI_PORTFOLIO/"><img src="https://img.shields.io/badge/Portfolio-Neural%20Cartographer-0D9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/sounak-sarkar-aa230a248/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://www.linkedin.com/in/sounak-sarkar-aa230a248/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="mailto:hrick3130@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Direct%20Inquiry-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="mailto:hrick3130@gmail.com"><img src="https://img.shields.io/badge/Email-hrick3130%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   &nbsp;
-  <a href="https://kaggle.com/sounakss7">
-    <img src="https://img.shields.io/badge/Kaggle-Datasets%20%26%20Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
+  <a href="https://kaggle.com/sounakss7"><img src="https://img.shields.io/badge/Kaggle-Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   &nbsp;
-  <a href="https://leetcode.com/sounakss7">
-    <img src="https://img.shields.io/badge/LeetCode-Algorithms-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-  </a>
+  <a href="https://leetcode.com/sounakss7"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
 </p>
 
 <p align="center">
   <sub>⚡ <i>"Architecting resilient agentic intelligence from fundamental principles to production scale."</i> ⚡</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,55:1e293b,100:0f172a&height=120&section=footer" alt="Footer Wave"/>
 </p>
